@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Docs</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css" id="hljs-theme">
+<link rel="icon" id="favicon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="sidebar-header">
+      <button id="sidebar-close" aria-label="Close navigation">&times;</button>
+    </div>
+    <div id="sidebar-brand"></div>
+    <div id="sidebar-search">
+      <svg class="sidebar-search-icon" viewBox="0 0 24 24" width="14" height="14">
+        <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input type="text" id="sidebar-search-input" placeholder="Filter pages..." autocomplete="off">
+    </div>
+    <div id="sidebar-content"></div>
+  </aside>
+  <div id="sidebar-overlay"></div>
+
+  <main id="content">
+    <header>
+      <button id="menu-toggle" aria-label="Open navigation">&#9776;</button>
+      <span id="header-page-title"></span>
+      <div class="header-actions">
+        <div class="header-search">
+          <svg class="header-search-icon" viewBox="0 0 24 24" width="16" height="16">
+            <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <input type="text" id="search-input" placeholder="Search docs..." autocomplete="off">
+          <div id="search-results" class="hidden"></div>
+        </div>
+        <select id="theme-select" aria-label="Select theme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="sepia">Sepia</option>
+        <option value="solarized-light">Solarized</option>
+        <option value="nord">Nord</option>
+        <option value="dracula">Dracula</option>
+        <option value="monokai">Monokai</option>
+        <option value="one-dark">One Dark</option>
+        <option value="one-light">One Light</option>
+        <option value="gruvbox-dark">Gruvbox</option>
+        <option value="a11y-dark">A11Y Dark</option>
+        <option value="github-light">GitHub Light</option>
+        <option value="github-dark">GitHub Dark</option>
+        <option value="amoled-dark">AMOLED Dark</option>
+      </select>
+    </header>
+    <div id="markdown-content"></div>
+    <nav id="page-nav" class="hidden"></nav>
+  </main>
+
+  <aside id="toc-sidebar">
+    <div class="toc-title">On this page</div>
+    <nav id="toc-content"></nav>
+  </aside>
+
+  <button id="back-to-top" aria-label="Back to top">&uarr;</button>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
